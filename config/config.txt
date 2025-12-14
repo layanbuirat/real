@@ -1,0 +1,61 @@
+# ==============================================
+# Genetic Algorithm Parameters for Rescue Robots
+# ==============================================
+# Project: ENCS4330 - Real-Time Applications
+# University: Birzeit University
+# ==============================================
+
+[GeneticAlgorithm]
+population_size = 50
+max_generations = 200
+mutation_rate = 0.05
+crossover_rate = 0.8
+elitism_percentage = 10
+tournament_size = 3
+convergence_threshold = 0.001
+stagnation_generations = 20
+
+[GridSettings]
+grid_width = 20
+grid_height = 20
+grid_depth = 5
+start_x = 0
+start_y = 0
+start_z = 0
+end_x = 19
+end_y = 19
+end_z = 4
+
+[Robots]
+num_robots = 10
+max_path_length = 100
+robot_speed = 1.0
+
+[Survivors]
+num_survivors = 15
+survivor_priority_min = 1
+survivor_priority_max = 10
+
+[Obstacles]
+obstacle_density = 0.3
+max_risk_level = 10
+
+[FitnessWeights]
+weight_survivors = 2.0
+weight_coverage = 1.5
+weight_length = 0.5
+weight_risk = 1.0
+weight_priority = 0.8
+
+[IPC]
+num_worker_processes = 4
+shm_grid_key = 1234
+shm_pop_key = 1235
+msg_queue_key = 1236
+sem_key = 1237
+
+[Output]
+log_level = 2
+save_best_paths = true
+visualization = false
+results_file = results.txt

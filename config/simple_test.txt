@@ -1,0 +1,14 @@
+grid_width = 5
+grid_height = 5
+grid_depth = 2
+population_size = 10
+max_generations = 1
+mutation_rate = 0.1
+crossover_rate = 0.8
+elitism_percentage = 10.0
+num_robots = 1
+num_worker_processes = 1
+log_level = 3
+shm_grid_key = 1111
+msg_queue_key = 2222
+sem_key = 3333
